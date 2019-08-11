@@ -25,7 +25,7 @@ $ apt update
 $ apt install golang-go
 ```
 Now, you are able to compile a golang code.
-If you are ready to go the next step, let's get the go-swagger package.
+If you are ready to go to the next step, let's get the go-swagger package.
 
 ```bash
 $ echo "deb [trusted=yes] https://dl.bintray.com/go-swagger/goswagger-debian ubuntu main" >> /etc/apt/sources.list
