@@ -42,6 +42,9 @@ Even you have all the tools, you could be confused because you don't know how to
 
 # References
 [[1] Open API Specification](https://github.com/OAI/OpenAPI-Specification)
+
 [[2] Swagger](https://swagger.io/)
+
 [[3] golang](https://golang.org/)
+
 [[4] go-swagger](https://github.com/go-swagger/go-swagger)
